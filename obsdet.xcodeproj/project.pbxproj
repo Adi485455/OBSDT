@@ -1,0 +1,402 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1B6B9A6B1F804A815AB5520E /* GenericObstacleProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B76D6D137DF4DEE349EE13D /* GenericObstacleProbe.swift */; };
+		2D7B05BDEEC85D6A84E5E9F8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B9334FEFF517E891D2A40AE8 /* Assets.xcassets */; };
+		3AE8394AC47FB7F00A036527 /* ObstacleDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F3EC7419ECDB494E1BB755 /* ObstacleDetector.swift */; };
+		42B2B8E900A95B2BBC2A66D3 /* ARViewContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3706C21A2A80638DF27A2EB5 /* ARViewContainer.swift */; };
+		4967F75005E981D6445EDF68 /* HUDOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC9505FD85958365A6C5A8D2 /* HUDOverlay.swift */; };
+		4AFBBAEDE2AC77810D0759B4 /* yolov8n.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = 0B133939E6434E108E2F8388 /* yolov8n.mlpackage */; };
+		5C2DA788CC54B5418FC8DF3D /* DetectionOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6854EC13E31CDD57584C418B /* DetectionOverlay.swift */; };
+		6E4B8F499F894F6832B81028 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AF1CA70650782676B7EF37F /* ContentView.swift */; };
+		9A2B93579CCDC83B9FE41435 /* ProximityPill.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E929C55A05E127800150844 /* ProximityPill.swift */; };
+		AA530445E4DFCFE409A8D4AE /* ObsDetApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47A06A615EC9113805D4628C /* ObsDetApp.swift */; };
+		B01A95E0F50F5223BA5A3C13 /* ObjectLabeler.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE5B56CDA400987B34B07F14 /* ObjectLabeler.swift */; };
+		BA099765A9EF32CC8860F82C /* DepthFuser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 461463F5C745C156A2BB8BD3 /* DepthFuser.swift */; };
+		CBE7D81A21E91709410B72C6 /* LabeledDetection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86D5250C8B83BA71E9DE3668 /* LabeledDetection.swift */; };
+		CD58E4C0C8F86AFCBD63B354 /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB2630480A5170552616B367 /* HapticManager.swift */; };
+		DEBC6A93F17E1D15D30A961A /* StatusPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30A874EB248ECC850CE150C3 /* StatusPanel.swift */; };
+		EEA5B696948F313C5F78F549 /* DistanceRingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E8EF1FEB257FDB93EDBB68F /* DistanceRingView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0B133939E6434E108E2F8388 /* yolov8n.mlpackage */ = {isa = PBXFileReference; lastKnownFileType = folder.mlpackage; path = yolov8n.mlpackage; sourceTree = "<group>"; };
+		0E942D62B593694D7D9A39E2 /* obsdetyolo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = obsdetyolo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		30A874EB248ECC850CE150C3 /* StatusPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusPanel.swift; sourceTree = "<group>"; };
+		3706C21A2A80638DF27A2EB5 /* ARViewContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARViewContainer.swift; sourceTree = "<group>"; };
+		3E8EF1FEB257FDB93EDBB68F /* DistanceRingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DistanceRingView.swift; sourceTree = "<group>"; };
+		461463F5C745C156A2BB8BD3 /* DepthFuser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DepthFuser.swift; sourceTree = "<group>"; };
+		47A06A615EC9113805D4628C /* ObsDetApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObsDetApp.swift; sourceTree = "<group>"; };
+		55F3EC7419ECDB494E1BB755 /* ObstacleDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObstacleDetector.swift; sourceTree = "<group>"; };
+		5E929C55A05E127800150844 /* ProximityPill.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProximityPill.swift; sourceTree = "<group>"; };
+		6854EC13E31CDD57584C418B /* DetectionOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetectionOverlay.swift; sourceTree = "<group>"; };
+		6AF1CA70650782676B7EF37F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		86D5250C8B83BA71E9DE3668 /* LabeledDetection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabeledDetection.swift; sourceTree = "<group>"; };
+		9B76D6D137DF4DEE349EE13D /* GenericObstacleProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenericObstacleProbe.swift; sourceTree = "<group>"; };
+		AE5B56CDA400987B34B07F14 /* ObjectLabeler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObjectLabeler.swift; sourceTree = "<group>"; };
+		B9334FEFF517E891D2A40AE8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FB2630480A5170552616B367 /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		FC9505FD85958365A6C5A8D2 /* HUDOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HUDOverlay.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0A44ADC845E014D0EA3ACA3F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0E942D62B593694D7D9A39E2 /* obsdetyolo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0D516C4FC20A4C8025BE40EE = {
+			isa = PBXGroup;
+			children = (
+				252D8097E1825BD540C8D009 /* obsdet-ios */,
+				0A44ADC845E014D0EA3ACA3F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		252D8097E1825BD540C8D009 /* obsdet-ios */ = {
+			isa = PBXGroup;
+			children = (
+				B9334FEFF517E891D2A40AE8 /* Assets.xcassets */,
+				6AF1CA70650782676B7EF37F /* ContentView.swift */,
+				47A06A615EC9113805D4628C /* ObsDetApp.swift */,
+				0B133939E6434E108E2F8388 /* yolov8n.mlpackage */,
+				387083169F112BE6B69EEB3A /* AR */,
+				8991274527CDA80BFE33BF3F /* Detection */,
+				28495184C0E06DEB756A5D73 /* Services */,
+				B62C09251E2552CD03372F9C /* UI */,
+			);
+			path = "obsdet-ios";
+			sourceTree = "<group>";
+		};
+		28495184C0E06DEB756A5D73 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				FB2630480A5170552616B367 /* HapticManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		387083169F112BE6B69EEB3A /* AR */ = {
+			isa = PBXGroup;
+			children = (
+				3706C21A2A80638DF27A2EB5 /* ARViewContainer.swift */,
+				55F3EC7419ECDB494E1BB755 /* ObstacleDetector.swift */,
+			);
+			path = AR;
+			sourceTree = "<group>";
+		};
+		8991274527CDA80BFE33BF3F /* Detection */ = {
+			isa = PBXGroup;
+			children = (
+				461463F5C745C156A2BB8BD3 /* DepthFuser.swift */,
+				9B76D6D137DF4DEE349EE13D /* GenericObstacleProbe.swift */,
+				86D5250C8B83BA71E9DE3668 /* LabeledDetection.swift */,
+				AE5B56CDA400987B34B07F14 /* ObjectLabeler.swift */,
+			);
+			path = Detection;
+			sourceTree = "<group>";
+		};
+		B62C09251E2552CD03372F9C /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				6854EC13E31CDD57584C418B /* DetectionOverlay.swift */,
+				3E8EF1FEB257FDB93EDBB68F /* DistanceRingView.swift */,
+				FC9505FD85958365A6C5A8D2 /* HUDOverlay.swift */,
+				5E929C55A05E127800150844 /* ProximityPill.swift */,
+				30A874EB248ECC850CE150C3 /* StatusPanel.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		31189DABBB41E33C4D3D73B6 /* obsdet */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 20B24B3033A1649B1177CADF /* Build configuration list for PBXNativeTarget "obsdet" */;
+			buildPhases = (
+				FC7F5907371707AF6E68861D /* Sources */,
+				7A34F186A4E05467EC1E17B0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = obsdet;
+			packageProductDependencies = (
+			);
+			productName = obsdet;
+			productReference = 0E942D62B593694D7D9A39E2 /* obsdetyolo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A7C6A46DABA3BBD98E30B353 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					31189DABBB41E33C4D3D73B6 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 26D524013A8893AD8F78A792 /* Build configuration list for PBXProject "obsdet" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0D516C4FC20A4C8025BE40EE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0A44ADC845E014D0EA3ACA3F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				31189DABBB41E33C4D3D73B6 /* obsdet */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7A34F186A4E05467EC1E17B0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2D7B05BDEEC85D6A84E5E9F8 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FC7F5907371707AF6E68861D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				42B2B8E900A95B2BBC2A66D3 /* ARViewContainer.swift in Sources */,
+				6E4B8F499F894F6832B81028 /* ContentView.swift in Sources */,
+				BA099765A9EF32CC8860F82C /* DepthFuser.swift in Sources */,
+				5C2DA788CC54B5418FC8DF3D /* DetectionOverlay.swift in Sources */,
+				EEA5B696948F313C5F78F549 /* DistanceRingView.swift in Sources */,
+				1B6B9A6B1F804A815AB5520E /* GenericObstacleProbe.swift in Sources */,
+				4967F75005E981D6445EDF68 /* HUDOverlay.swift in Sources */,
+				CD58E4C0C8F86AFCBD63B354 /* HapticManager.swift in Sources */,
+				CBE7D81A21E91709410B72C6 /* LabeledDetection.swift in Sources */,
+				B01A95E0F50F5223BA5A3C13 /* ObjectLabeler.swift in Sources */,
+				AA530445E4DFCFE409A8D4AE /* ObsDetApp.swift in Sources */,
+				3AE8394AC47FB7F00A036527 /* ObstacleDetector.swift in Sources */,
+				9A2B93579CCDC83B9FE41435 /* ProximityPill.swift in Sources */,
+				DEBC6A93F17E1D15D30A961A /* StatusPanel.swift in Sources */,
+				4AFBBAEDE2AC77810D0759B4 /* yolov8n.mlpackage in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		6CE31AD83D7E4BD66B36FDF7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = R3TA26K6Y5;
+				INFOPLIST_FILE = "obsdet-ios/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.obsdet.obsdetyolo;
+				PRODUCT_NAME = obsdetyolo;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		B9A5C511F6378BCF3957EB64 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		D89773C3336C5D77AB2D9D8B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = R3TA26K6Y5;
+				INFOPLIST_FILE = "obsdet-ios/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.obsdet.obsdetyolo;
+				PRODUCT_NAME = obsdetyolo;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F4C4BB6BEA3201546ACD8B4D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		20B24B3033A1649B1177CADF /* Build configuration list for PBXNativeTarget "obsdet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D89773C3336C5D77AB2D9D8B /* Debug */,
+				6CE31AD83D7E4BD66B36FDF7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		26D524013A8893AD8F78A792 /* Build configuration list for PBXProject "obsdet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B9A5C511F6378BCF3957EB64 /* Debug */,
+				F4C4BB6BEA3201546ACD8B4D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A7C6A46DABA3BBD98E30B353 /* Project object */;
+}

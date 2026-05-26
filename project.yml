@@ -1,0 +1,37 @@
+name: obsdet
+options:
+  bundleIdPrefix: com.obsdet
+  createIntermediateGroups: true
+  deploymentTarget:
+    iOS: "16.0"
+
+configs:
+  Debug: debug
+  Release: release
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_PREVIEWS: "YES"
+    GENERATE_INFOPLIST_FILE: "NO"
+
+targets:
+  obsdet:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: obsdet-ios
+        excludes:
+          - "Info.plist"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.obsdet.obsdetyolo
+        PRODUCT_NAME: obsdetyolo
+        INFOPLIST_FILE: obsdet-ios/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        TARGETED_DEVICE_FAMILY: "1"
+        SUPPORTED_PLATFORMS: "iphoneos iphonesimulator"
